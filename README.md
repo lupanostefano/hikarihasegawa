@@ -8,7 +8,7 @@ Independent and self-funded — if my work saves you time, you can buy me a coff
 
 <a href="https://ko-fi.com/hikari22"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy me a coffee on Ko-fi" height="32"></a>
 
-Hikari Hasegawa is an independent open-source software initiative focused on building **free, useful and transparent software** designed around user ownership.
+Hikari Hasegawa is an independent software initiative focused on building **free, useful and transparent software** designed around user ownership.
 
 The goal is simple:
 
@@ -21,14 +21,14 @@ AI is used as a development multiplier — not as a replacement for engineering 
 Every project aims to be:
 
 * **Free to use**
-* **Open Source**
+* **Open source as a rule**. [Zanmato](https://github.com/lupanostefano/zanmato#why-you-cannot-read-its-code) is a deliberate exception
 * **Privacy-first**
 * **Local-first whenever possible**
-* **Transparent and auditable**
+* **Transparent about what it does**
 * **Without ads or forced accounts**
 * **Without artificial “Pro” limitations**
 
-The long-term goal is to release **a new open-source software project approximately every month**, tackling real problems that are too often solved through subscriptions, invasive data collection or unnecessary cloud services.
+The long-term goal is to release **a new software project approximately every month**, tackling real problems that are too often solved through subscriptions, invasive data collection or unnecessary cloud services.
 
 ### Current projects
 
