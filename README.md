@@ -34,7 +34,6 @@ The long-term goal is to release **a new software project approximately every mo
 
 * **[Zanmato](https://github.com/lupanostefano/zanmato)**: local AI on your own graphics card, with one switch. On the [Microsoft Store](https://apps.microsoft.com/detail/9PDPFZQJMQQV).
 * **[VersoCon](https://github.com/lupanostefano/versocon)**: convert photos, PDFs, Office files and videos without uploading them.
-* **[Gravitone](https://github.com/lupanostefano/Gravitone)**: a real Dock for Windows 11.
 * In progress: **[BureauTrans](https://github.com/lupanostefano/BureauTrans)**, offline translation of documents between Italian and English, and **[Eden](https://github.com/lupanostefano/eden-local-agent)**, a personal AI companion that runs locally.
 
 ### The philosophy
